@@ -1,16 +1,16 @@
 // Turn the built site in dist/ into the private Firebase preview (not akhilcjacob.com):
 // noindex on every page (meta tag, robots.txt, and the X-Robots-Tag header in firebase.json),
-// and studio links pointed at the Tiny Bad Ideas preview instead of modrnmagic.app.
+// and studio links pointed at the Akhil's Workbench preview instead of modrnmagic.app.
 //
 //   npm ci && npx astro build
-//   node scripts/firebase-preview.mjs https://tinybadideas.web.app
+//   node scripts/firebase-preview.mjs https://akhils-workbench.web.app
 //   firebase deploy --only hosting --project akhilcjacob-portfolio --account akhil@modrnmagic.app
 import { readdirSync, readFileSync, writeFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const studio = process.argv[2];
 if (!/^https:\/\/[a-z0-9.-]+$/.test(studio ?? "")) {
-  console.error("usage: node scripts/firebase-preview.mjs https://<tbi-site>.web.app");
+  console.error("usage: node scripts/firebase-preview.mjs https://<studio-site>.web.app");
   process.exit(1);
 }
 const META = '<meta name="robots" content="noindex, nofollow">';
