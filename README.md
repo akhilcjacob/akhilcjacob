@@ -1,13 +1,18 @@
 <img src="public/me.jpeg" width="96" align="right" alt="Akhil Jacob">
 
-### Akhil Jacob
+### hi, I'm Akhil
 
-Platform engineer in San Diego. I build APIs, identity and AI infrastructure.
+I build things at the bottom of the stack by day and things I actually want to use by night.
 
-- **Now:** Founding Platform Engineer at [Steno](https://steno.ai).
-- **Before:** Datavant (healthcare data platform, OAuth2 API access) and Microsoft (Azure Active Directory).
-- **On the side:** [Akhil's Workbench](https://workbench.akhilcjacob.com), where I design, build and ship my own web and mobile products.
+**On the workbench right now**
 
-Most of my current work lives in private repositories. The public repos here are mostly earlier projects.
+- **Ramble**: dictation for Android that doesn't mangle what I said
+- **Agent Flightboard**: air traffic control for a fleet of coding agents
+- **Drift**: a calmer Android launcher
+- a fork of [Hex](https://github.com/akhilcjacob/Hex), because voice-to-text on the Mac should be mine to tinker with
 
-[akhilcjacob.com](https://akhilcjacob.com) · [Resume](https://akhilcjacob.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/akhilcjacob)
+A lot of this is private while it's half-built. It'll show up here as it gets open-sourced.
+
+The finished stuff lives at [workbench.akhilcjacob.com](https://workbench.akhilcjacob.com). The rest of me is at [akhilcjacob.com](https://akhilcjacob.com).
+
+<sub>Older repos below are mostly college-era: drones, Flappy Bird RL, a robotics team, an Arch rice. Kept for nostalgia.</sub>
